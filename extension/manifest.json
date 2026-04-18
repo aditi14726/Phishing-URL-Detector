@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing URL Detector",
+  "version": "1.0",
+  "description": "Detects phishing URLs in real-time using ML",
+  "permissions": ["activeTab", "tabs"],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
