@@ -67,10 +67,8 @@ The model extracts 13 features from every URL:
 
 These features are fed into an XGBoost classifier trained on a labelled dataset of phishing and legitimate URLs.
 
-## Project Structure
+
 
 ## Contributing
 Pull requests are welcome! Feel free to open an issue for bugs or feature suggestions.
 
-## License
-MIT License
